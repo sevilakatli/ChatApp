@@ -7,5 +7,6 @@ C# ve Windows Forms kullanılarak geliştirilmiş, TCP/IP soket programlama alty
 - **Eşzamanlı Mesajlaşma:** Arka plan iş parçacıkları (Thread/Task) sayesinde arayüzü dondurmadan anlık mesaj alma ve gönderme
 - **Bağlantı Yönetimi:** IP adresi ve port numarası üzerinden sunucu başlatma, bağlanma ve bağlantı durumu takibi
 
-## Ekran Görüntüsü
-![TCP/IP Sohbet Uygulaması](chat.png)
+## Ekran Görüntüleri
+![TCP/IP Sohbet Uygulaması - 1](chat1.png)
+![TCP/IP Sohbet Uygulaması - 2](chat2.png)
